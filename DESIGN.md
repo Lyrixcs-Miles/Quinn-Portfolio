@@ -243,7 +243,7 @@ The full ramp below is the real, complete scale — every literal `font-size` in
 
 **Label/meta tier (Manrope, mostly uppercase + tracked):**
 - **Button Label** (700, 0.82rem, letter-spacing 0.08em): `.btn-primary`, `.btn-primary-inverse`, `.btn-secondary`.
-- **Footnote** (400, 0.85rem): `.brand-back-link`, `.site-footer`.
+- **Footnote** (400, 0.85rem): `.brand-back-link`, `.site-footer` (copyright line, and `.site-credit` under it with underlined links in the text colour).
 - **Note** (400, 0.8rem): `.work-note`, `.lightbox-caption`.
 - **Label** (700, 0.78rem, letter-spacing 0.1em): nav links, `.portfolio-filters button`, `.brand-index-arrow`.
 - **Kicker** (700, 0.75rem, letter-spacing 0.2em): `.kicker` (the eyebrow-plus-hairline label).

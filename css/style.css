@@ -1293,6 +1293,16 @@ button:focus-visible {
   font-size: 0.85rem;
 }
 
+.site-credit {
+  margin-top: 0.6rem;
+}
+
+.site-credit a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* ==========================================================================
    Entrance motion (single authored moment, CSS-only so it never depends
    on JS/observer timing and never leaves content stuck invisible)
